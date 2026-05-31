@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Pizza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1 class="header__logo">Bella <span>Pizza</span></h1>
+    <nav class="header__nav">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <span class="hero__eyebrow">Desde 2018 · Forno a lenha</span>
+    <h2 class="hero__title">A melhor pizza da cidade</h2>
+    <p class="hero__subtitle">Massa artesanal, ingredientes frescos e entrega em até 40 minutos.</p>
+    <div class="hero__cta">
+        <span class="hero__badge">Oferta!</span>
+        <a href="#contato" class="btn btn-danger btn-lg rounded-pill px-4 shadow">Peça agora</a>
+    </div>
+</section>
+
+<div class="promo-alert alert alert-warning border-0 text-center m-0" role="alert">
+    <strong>Promoção:</strong> frete grátis em pedidos acima de R$ 50 — válido até domingo.
+</div>
+
+<section id="cardapio" class="cardapio">
+    <p class="section-eyebrow">Nossas especialidades</p>
+    <h2 class="section-title">Cardápio</h2>
+    <div class="cardapio__grid">
+        <article class="card-pizza">
+            <div class="card-pizza__img" style="background-image: url('https://images.unsplash.com/photo-1628840042760-356ecd78904a?w=400')"></div>
+            <div class="card-pizza__body">
+                <div class="card-pizza__head">
+                    <h3>Calabresa</h3>
+                    <span class="card-pizza__price">R$ 42</span>
+                </div>
+                <p>Molho de tomate, mussarela e calabresa defumada.</p>
+            </div>
+        </article>
+        <article class="card-pizza">
+            <div class="card-pizza__img" style="background-image: url('https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400')"></div>
+            <div class="card-pizza__body">
+                <div class="card-pizza__head">
+                    <h3>Margherita</h3>
+                    <span class="card-pizza__price">R$ 38</span>
+                </div>
+                <p>Molho, mussarela, tomate fresco e manjericão.</p>
+            </div>
+        </article>
+        <article class="card-pizza">
+            <div class="card-pizza__img" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400')"></div>
+            <div class="card-pizza__body">
+                <div class="card-pizza__head">
+                    <h3>Frango Catupiry</h3>
+                    <span class="card-pizza__price">R$ 45</span>
+                </div>
+                <p>Frango desfiado temperado e catupiry cremoso.</p>
+            </div>
+        </article>
+        <article class="card-pizza">
+            <div class="card-pizza__img" style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400')"></div>
+            <div class="card-pizza__body">
+                <div class="card-pizza__head">
+                    <h3>Quatro Queijos</h3>
+                    <span class="card-pizza__price">R$ 48</span>
+                </div>
+                <p>Mussarela, parmesão, gorgonzola e provolone.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section id="sobre" class="sobre">
+    <div class="sobre__media">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=600" alt="Pizza artesanal na Bella Pizza">
+    </div>
+    <div class="sobre__texto">
+        <p class="section-eyebrow section-eyebrow--left">Nossa história</p>
+        <h2>Sobre nós</h2>
+        <p>
+            A Bella Pizza nasceu do amor pela culinária italiana. Preparamos cada pizza
+            com massa fermentada por 48 horas e ingredientes selecionados, para você
+            saborear o autêntico sabor da Itália em cada fatia.
+        </p>
+        <ul class="sobre__features">
+            <li>Massa artesanal</li>
+            <li>Forno a lenha</li>
+            <li>Entrega rápida</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contato" class="contato">
+    <p class="section-eyebrow section-eyebrow--light">Fale conosco</p>
+    <h2 class="section-title section-title--light">Contato</h2>
+    <div class="contato__info">
+        <div class="contato__bloco">
+            <span class="contato__icon" aria-hidden="true">📍</span>
+            <h3>Endereço</h3>
+            <p>Rua das Pizzas, 123 — Centro</p>
+        </div>
+        <div class="contato__bloco">
+            <span class="contato__icon" aria-hidden="true">📞</span>
+            <h3>Telefone</h3>
+            <p>(11) 99999-9999</p>
+        </div>
+        <div class="contato__bloco">
+            <span class="contato__icon" aria-hidden="true">🕐</span>
+            <h3>Horário</h3>
+            <p>Segunda a domingo, 18h às 23h</p>
+        </div>
+    </div>
+    <form id="form-contato" class="contato__form" novalidate>
+        <h3 class="contato__form-title">Envie uma mensagem</h3>
+        <div class="mb-3">
+            <label for="nome" class="form-label">Nome</label>
+            <input type="text" class="form-control form-control-lg" id="nome" name="nome" placeholder="Seu nome" required>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">E-mail</label>
+            <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="seu@email.com" required>
+        </div>
+        <div class="mb-4">
+            <label for="mensagem" class="form-label">Mensagem</label>
+            <textarea class="form-control form-control-lg" id="mensagem" name="mensagem" rows="3" placeholder="Como podemos ajudar?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill">Enviar mensagem</button>
+    </form>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2026 Bella Pizza. Todos os direitos reservados.</p>
+</footer>
+
+<div class="modal fade" id="modal-sucesso" tabindex="-1" aria-labelledby="modal-sucesso-label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-content--modern">
+            <div class="modal-header border-0">
+                <h2 class="modal-title fs-5" id="modal-sucesso-label">Mensagem enviada</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body pt-0">
+                Obrigado pelo contato! Retornaremos em breve.
+            </div>
+            <div class="modal-footer border-0">
+                <button type="button" class="btn btn-success rounded-pill px-4" data-bs-dismiss="modal">Ok</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.getElementById('form-contato').addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!this.checkValidity()) {
+            this.classList.add('was-validated');
+            return;
+        }
+        const modal = new bootstrap.Modal(document.getElementById('modal-sucesso'));
+        modal.show();
+        this.reset();
+        this.classList.remove('was-validated');
+    });
+</script>
+</body>
+</html>
